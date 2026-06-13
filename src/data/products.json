@@ -1,0 +1,27 @@
+[
+  {
+    "id": "prod_9201",
+    "slug": "aluminium-dry-mop-combo",
+    "is_active": true,
+    "meta": {
+      "title": "Aluminium Dry Mop Combo Set Price in BD | Nexaget",
+      "description": "Premium 360-degree rotating lightweight mop. Cash on Delivery across Bangladesh."
+    },
+    "content": {
+      "title_bangla": "প্রিমিয়াম অ্যালুমিনিয়াম ড্রাই মপ কম্বো সেট",
+      "headline_hook": "১০০% অ্যালুমিনিয়াম বডি এবং ৩৬০ ডিগ্রি রোটেশন সহ সহজে ঘর পরিষ্কার করুন!",
+      "video_placeholder_text": "[Product Demo Video/GIF Placeholder Area]",
+      "features": [
+        "১০০% প্রিমিয়াম অ্যালুমিনিয়াম বডি ও দীর্ঘস্থায়ী স্থায়িত্ব",
+        "৩৬০ ডিগ্রি ফ্লেক্সিবল রোটেশন যা ঘরের কোণায় সহজে পৌঁছায়",
+        "যেকোনো ধরনের ফ্লোর বা মেঝের জন্য শতভাগ উপযোগী"
+      ]
+    },
+    "economics": {
+      "original_price": 1499,
+      "sale_price": 999,
+      "delivery_dhaka": 70,
+      "delivery_outside": 130
+    }
+  }
+]
